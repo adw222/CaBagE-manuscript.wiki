@@ -105,7 +105,8 @@ LNB (keep at room temp)
 AMX (keeping on ice after thaw)
 
 ## Adapter ligation and  Ampure Purification
-- [ ]  In a separate tube, make "Ligation mix”: *NOTE: Make separately for each sample if generating multiple libraries*
+- [ ]  In a separate tube, make "Ligation mix”: 
+*NOTE: Make separately for each sample if generating multiple libraries*
 
 |Stock | Volume (uL) | Notes |
 |---|---|---|
@@ -144,8 +145,8 @@ AMX (keeping on ice after thaw)
 - [ ] Draw a few uLs fluid form priming port of FLO-MIN106
 - [ ] Perform initial priming of flow cell by loading 800uL FLB into MinION priming port - wait 5 minutes
 - [ ] Finish library prep by adding the following components to the DNA eluate:
-26uL SQB
-9.5uL Loading beads (LB)
-0.5uL SQT
+*26uL SQB
+*9.5uL Loading beads (LB)
+*0.5uL SQT
 - [ ] Perform second flow cell priming with 200uL of a [70uL SQB + 70uL NFW + 70uL FLB], then immediately afterwards load sample dropwise into MinION sample loading port
 - [ ] Start sequencing run using MinKNOW software
