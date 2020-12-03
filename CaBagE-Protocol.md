@@ -48,6 +48,7 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 - [ ] Incubate 10 minutes at 25°C
 
 **Cas9 Digestion**
+
 *Add to Previous Reaction Product [23.5uL]:*
 |Stock | Volume (uL) | Final Concentration |
 |---|---|---|
