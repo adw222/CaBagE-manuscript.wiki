@@ -114,6 +114,7 @@ Dilute the HiFi Cas9 1:5 using the 1.25X CutSmart made above:
 - [ ] Hold at 12°C
 
 **During this incubation, get out the following components from SQK-LSK109 reagents to thaw:**
+
 LNB (keep at room temp)
 AMX (keeping on ice after thaw)
 
