@@ -65,12 +65,14 @@ Dilute the HiFi Cas9 1:5 using the 1.25X CutSmart made above (1uL HiFi Cas9 + 4u
 **While Cas9 is incubating:**
 
 - [ ] Dilute the 10X CutSmart buffer with Nuclease Free Water (NFW) to make 3X CutSmart Buffer
+
 |Stock | Volume (uL) |
 |---|---|
 | NFW | 7 |
 | 10X CutSmart Buffer | 3 |
 
 - [ ] Make Exo Mix
+
 | Stock | Volume (uL) |
 |---|---|
 | 3X CutSmart Buffer | 4 |
