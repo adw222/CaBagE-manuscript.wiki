@@ -48,9 +48,9 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 - [ ] Incubate 10 minutes at 25°C
 
 **Cas9 Digestion**
-|Add to Previous Reaction Product [23.5uL]:|
+|Add to Previous Reaction Product [23.5uL]:|||
 |---|---|---|
-|10X Cutsmart Buffer | 1.5 | 1X |
+|10X CutSmart Buffer | 1.5 | 1X |
 |15 nM substrate DNA | 15 | 1.5nM |
 ||||
 |Total Volume: | 40 | | |
@@ -61,20 +61,22 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 **While Cas9 is incubating:**
 
 - [ ] Dilute the 10X CutSmart buffer with Nuclease Free Water (NFW) to make 3X CutSmart Buffer
-_Stock			Volume (uL) X1_
-NFW			7
-10X CutSmart Buffer	3
+|Stock | Volume (uL) X1 |
+|---|---|
+| NFW | 7
+| 10X CutSmart Buffer | 3 |
 
 - [ ] Make Exo Mix
-_Stock			Volume (uL) X1_
-3X CutSmart Buffer	4
-Lambda Exo		4
-Exo I			2
-Exo III			2
+|Stock | Volume (uL) X1|
+|---|---|
+|3X CutSmart Buffer | 4 |
+Lambda Exo | 4 |
+Exo I | 2 |
+Exo III | 2 |
 
 **Exonuclease Digestion**
-Add to Previous Reaction Product [40uL]:
-_Stock			Volume (uL) X1_
+*Add to Previous Reaction Product [40uL]:*
+| Stock | Volume (uL) X1 |
 Diluted Exo Mix		10
 
 Total Volume:		50
