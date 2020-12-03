@@ -31,8 +31,10 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 - [ ] Without disturbing the bead pellet, carefully transfer 20 μl of the supernatant to a fresh, sterile microfuge tube.
 
 **Prepare working mix of HiFi Cas9 ice:**
-	Dilute the 10X CutSmart buffer 1:8 with Nuclease Free Water (NFW) to make 1.25X CutSmart Buffer (14uL NFW + 2uL 10X CutSmart Buffer)
-        Dilute the HiFi Cas9 1:5 using the 1.25X CutSmart made above (1uL HiFi Cas9 + 4uL 1.25X CutSmart)
+
+Dilute the 10X CutSmart buffer 1:8 with Nuclease Free Water (NFW) to make 1.25X CutSmart Buffer (14uL NFW + 2uL 10X CutSmart Buffer)
+
+Dilute the HiFi Cas9 1:5 using the 1.25X CutSmart made above (1uL HiFi Cas9 + 4uL 1.25X CutSmart)
 
 **Cas9/Guide RNA Pre-Assembly**
 |Stock | Volume (uL) | Final Concentration |
