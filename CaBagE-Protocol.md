@@ -1,4 +1,4 @@
-##Sample Preparation: Target Enrichment
+## Sample Preparation: Target Enrichment
 **Samples**: 3-5 ug high molecular weight genomic DNA
 **Guides:** Assembled crRNA+tracr gRNA pair flanking target region in PAM-in orientation
 
@@ -34,14 +34,15 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
         Dilute the HiFi Cas9 1:5 using the 1.25X CutSmart made above (1uL HiFi Cas9 + 4uL 1.25X CutSmart)
 
 **Cas9/Guide RNA Pre-Assembly**
-Stock				Volume (uL)		Final Concentration
-dH2O				19.3			
-10X Cutsmart Buffer		2.5				1X
-10 uM sgRNA For			0.6				150nM
-10 uM sgRNA Rev			0.6				150nM
-1:5 diluted 62μM HiFI Cas9	0.5				155nM
-
-Total Volume:			23.5
+|Stock | Volume (uL) | Final Concentration |
+|---|---|---|
+|dH2O | 19.3 ||			
+|10X Cutsmart Buffer |	2.5 | 1X |
+|10 uM sgRNA For | 0.6 | 150nM |
+|10 uM sgRNA Rev | 0.6 | 150nM |
+|1:5 diluted 62μM HiFI Cas9 | 0.5 | 155nM |
+||||
+|Total Volume: | 23.5 | |
 
 - [ ] Incubate 10 minutes at 25°C
 
