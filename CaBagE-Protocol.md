@@ -1,10 +1,10 @@
-# CaBagE Protocol
-**Samples**: 5 ug high molecular weight genomic DNA
-
+##Sample Preparation: Target Enrichment
+**Samples**: 3-5 ug high molecular weight genomic DNA
 **Guides:** Assembled crRNA+tracr gRNA pair flanking target region in PAM-in orientation
 
 **NEBNext FFPE Repair**
 Mix the following components in a sterile nuclease-free tube:
+
 _Reagent			X1_
 DNA (200ng/uL)			14 µl (5.01 ug)
 IDTE 1X				39.5 µl
