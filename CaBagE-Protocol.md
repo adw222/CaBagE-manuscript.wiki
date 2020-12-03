@@ -6,7 +6,7 @@
 Mix the following components in a sterile nuclease-free tube:
 
 | Reagent | X1 |
-----------------
+|---|---|
 | DNA (200ng/uL) | 14 µl (5.01 ug) |
 | IDTE 1X | 39.5 µl |
 | FFPE DNA Repair Buffer | 6.5 µl |
