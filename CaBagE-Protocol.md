@@ -32,9 +32,18 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 
 **Prepare working mix of HiFi Cas9 ice:**
 
-Dilute the 10X CutSmart buffer 1:8 with Nuclease Free Water (NFW) to make 1.25X CutSmart Buffer (14uL NFW + 2uL 10X CutSmart Buffer)
+Dilute the 10X CutSmart buffer 1:8 with Nuclease Free Water (NFW) to make 1.25X CutSmart Buffer 
 
-Dilute the HiFi Cas9 1:5 using the 1.25X CutSmart made above (1uL HiFi Cas9 + 4uL 1.25X CutSmart)
+|Stock | Volume (uL) |
+|---|---|
+| NFW | 14 |
+| 10X CutSmart Buffer | 2 |
+
+Dilute the HiFi Cas9 1:5 using the 1.25X CutSmart made above:
+|Stock | Volume (uL) |
+|---|---|
+| HiFi Cas9 | 1 |
+| 1.25X CutSmart Buffer | 4 |
 
 **Cas9/Guide RNA Pre-Assembly**
 |Stock | Volume (uL) | Final Concentration |
