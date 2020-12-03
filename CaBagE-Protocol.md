@@ -16,6 +16,7 @@ Mix the following components in a sterile nuclease-free tube:
 
 - [ ] Mix by flicking followed by a quick spin to collect all liquid from the sides of the tube.
 - [ ] Incubate at 20°C for 15 minutes.
+
 **Cleanup Using AMPure XP Beads**
 - [ ] Vortex AMPure XP Beads to resuspend.
 - [ ] Add 1.8X [111.6uL] of resuspended AMPure XP Beads to the repair reaction. Mix by flicking.
@@ -47,11 +48,12 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 - [ ] Incubate 10 minutes at 25°C
 
 **Cas9 Digestion**
-_Add to Previous Reaction Product [23.5uL]:_
-10X Cutsmart Buffer		1.5				1X
-15 nM substrate DNA		15				1.5nM
-
-Total Volume:			40
+|Add to Previous Reaction Product [23.5uL]:|
+|---|---|---|
+|10X Cutsmart Buffer | 1.5 | 1X |
+|15 nM substrate DNA | 15 | 1.5nM |
+||||
+|Total Volume: | 40 | | |
 
 - [ ] Mix thoroughly and pulse-spin in a microfuge
 - [ ] Incubate at 37°C for 15 minutes
