@@ -5,7 +5,7 @@
 **NEBNext FFPE Repair**
 Mix the following components in a sterile nuclease-free tube:
 
-| Reagent | X1 |
+| Reagent | Volume (uL) |
 |---|---|
 | DNA (200ng/uL) | 14 µl (5.01 ug) |
 | IDTE 1X | 39.5 µl |
@@ -48,12 +48,13 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 - [ ] Incubate 10 minutes at 25°C
 
 **Cas9 Digestion**
-|Add to Previous Reaction Product [23.5uL]:|||
+*Add to Previous Reaction Product [23.5uL]:*
+|Stock | Volume (uL) | Final Concentration |
 |---|---|---|
-|10X CutSmart Buffer | 1.5 | 1X |
-|15 nM substrate DNA | 15 | 1.5nM |
+| 10X CutSmart Buffer | 1.5 | 1X |
+| 15 nM substrate DNA | 15 | 1.5nM |
 ||||
-|Total Volume: | 40 | | |
+| Total Volume: | 40 | |
 
 - [ ] Mix thoroughly and pulse-spin in a microfuge
 - [ ] Incubate at 37°C for 15 minutes
@@ -61,35 +62,37 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 **While Cas9 is incubating:**
 
 - [ ] Dilute the 10X CutSmart buffer with Nuclease Free Water (NFW) to make 3X CutSmart Buffer
-|Stock | Volume (uL) X1 |
+|Stock | Volume (uL) |
 |---|---|
-| NFW | 7
+| NFW | 7 |
 | 10X CutSmart Buffer | 3 |
 
 - [ ] Make Exo Mix
-|Stock | Volume (uL) X1|
+| Stock | Volume (uL) |
 |---|---|
-|3X CutSmart Buffer | 4 |
-Lambda Exo | 4 |
-Exo I | 2 |
-Exo III | 2 |
+| 3X CutSmart Buffer | 4 |
+| Lambda Exo | 4 |
+| Exo I | 2 |
+| Exo III | 2 |
 
 **Exonuclease Digestion**
 *Add to Previous Reaction Product [40uL]:*
-| Stock | Volume (uL) X1 |
-Diluted Exo Mix		10
-
-Total Volume:		50
+| Stock | Volume (uL) |
+|---|---|
+| Diluted Exo Mix | 10 |
+|||
+| Total Volume: | 50 | 
 
 - [ ] Incubate at 37°C for 2 hours, 80°C for 20 minutes
 
 **A-tailing**
-Add to Previous Reaction Product [50uL]:
-_Stock			Volume (uL)_
-10mM dATP		1
-Taq Polymerase		1
-
-Total Volume:		52
+*Add to Previous Reaction Product [50uL]:*
+| Stock | Volume (uL) |
+|---|---|
+| 10mM dATP | 1 |
+|Taq Polymerase | 1 |
+|||
+| Total Volume: | 52 |
 
 - [ ] Incubate at 72°C for 5 minutes
 - [ ] Hold at 12°C
@@ -99,12 +102,13 @@ LNB (keep at room temp)
 AMX (keeping on ice after thaw)
 
 **Adapter ligation and  Ampure Purification**
-- [ ]  In a separate tube, make "Ligation mix”: NOTE: Make separately for each sample if generating multiple libraries
-_Stock			Volume (uL) X1  Notes_
-LNB			25		ligation buffer from LSK109 kit, must mix by pipetting because LNB is very viscous
-NFW			13
-Quick T4 Ligase		5		NEB (E6057)
-AMX			5		sequencing adaptor from LSK109 kit, AMX will degrade in this solution, add right before use
+- [ ]  In a separate tube, make "Ligation mix”: *NOTE: Make separately for each sample if generating multiple libraries*
+|Stock | Volume (uL) | Notes |
+|---|---|---|
+| LNB | 25 | ligation buffer from LSK109 kit, must mix by pipetting because LNB is very viscous |
+| NFW | 13 | |
+| Quick T4 Ligase | 5 | NEB (E6057) |
+| AMX | 5 | sequencing adaptor from LSK109 kit, AMX will degrade in this solution, add right before use |
 
 - [ ] Transfer samples to 1.5mL Eppindorf Tube
 - [ ] Using pipette, mix ligation mix gently until homogenous (LNB is very viscous)
