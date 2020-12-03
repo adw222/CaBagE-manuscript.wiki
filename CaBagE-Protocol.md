@@ -77,6 +77,7 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 | Exo III | 2 |
 
 **Exonuclease Digestion**
+
 *Add to Previous Reaction Product [40uL]:*
 | Stock | Volume (uL) |
 |---|---|
@@ -87,6 +88,7 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 - [ ] Incubate at 37°C for 2 hours, 80°C for 20 minutes
 
 **A-tailing**
+
 *Add to Previous Reaction Product [50uL]:*
 | Stock | Volume (uL) |
 |---|---|
@@ -102,7 +104,7 @@ visible liquid has evaporated. When the beads turn lighter brown and start to cr
 LNB (keep at room temp)
 AMX (keeping on ice after thaw)
 
-**Adapter ligation and  Ampure Purification**
+## Adapter ligation and  Ampure Purification
 - [ ]  In a separate tube, make "Ligation mix”: *NOTE: Make separately for each sample if generating multiple libraries*
 |Stock | Volume (uL) | Notes |
 |---|---|---|
@@ -136,7 +138,7 @@ AMX (keeping on ice after thaw)
 - [ ] Return tube with sample to magnetic rack , and allow 2min for beads to collect
 - [ ] Transfer (and keep!) ~15.8uL supernatant with DNA to a new PCR tube
 
-**Library Prep and Sequencing**
+## Library Prep and Sequencing
 
 - [ ] Draw a few uLs fluid form priming port of FLO-MIN106
 - [ ] Perform initial priming of flow cell by loading 800uL FLB into MinION priming port - wait 5 minutes
