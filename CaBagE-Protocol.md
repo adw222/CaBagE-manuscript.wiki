@@ -106,6 +106,7 @@ AMX (keeping on ice after thaw)
 
 ## Adapter ligation and  Ampure Purification
 - [ ]  In a separate tube, make "Ligation mix”: *NOTE: Make separately for each sample if generating multiple libraries*
+
 |Stock | Volume (uL) | Notes |
 |---|---|---|
 | LNB | 25 | ligation buffer from LSK109 kit, must mix by pipetting because LNB is very viscous |
