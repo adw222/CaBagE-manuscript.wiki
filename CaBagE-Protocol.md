@@ -5,13 +5,12 @@
 **NEBNext FFPE Repair**
 Mix the following components in a sterile nuclease-free tube:
 
-_Reagent			X1_
-DNA (200ng/uL)			14 µl (5.01 ug)
-IDTE 1X				39.5 µl
-FFPE DNA Repair Buffer		6.5 µl
-NEBNext FFPE DNA repair Mix	2 µl
-
-Total Volume			62 µl
+_Reagent.                     X1_
+DNA (200ng/uL).               14 µl (5.01 ug)
+IDTE 1X.                      39.5 µl
+FFPE DNA Repair Buffer.       6.5 µl
+NEBNext FFPE DNA repair Mix.  2 µl
+Total Volume.                 62 µl
 
 - [ ] Mix by flicking followed by a quick spin to collect all liquid from the sides of the tube.
 - [ ] Incubate at 20°C for 15 minutes.
